@@ -1,0 +1,13 @@
+# Rust build artifacts
+**/target/
+
+# Cargo lock file (include for binary projects, exclude for libraries)
+# Cargo.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
